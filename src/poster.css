@@ -1,0 +1,277 @@
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('/assets/fonts/BeVietnamPro-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('/assets/fonts/BeVietnamPro-Medium.ttf') format('truetype');
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('/assets/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('/assets/fonts/BeVietnamPro-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+.cinematic-edition { --font-display: var(--font-main); }
+.cinematic-edition :is(code, pre, kbd, samp) { font-family: inherit; }
+.cinematic-edition .poster-intro { text-wrap: balance; overflow-wrap: normal; }
+.cinematic-edition .editorial-case-title,
+.cinematic-edition .section-heading h2,
+.cinematic-edition .app-copy h2,
+.cinematic-edition .final-cta h2,
+.poster-copy h1, .poster-tvc h2 {
+  font-family: var(--editorial-title) !important;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.cinematic-edition .chapter-heading { margin-bottom: clamp(24px, 4vw, 54px); }
+.cinematic-edition .chapter-heading h2 {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(10px, 2vw, 25px);
+  margin: 0 !important;
+  font: 400 clamp(34px, 5.2vw, 73px)/1.24 var(--editorial-title) !important;
+  letter-spacing: .025em !important;
+  text-transform: uppercase;
+}
+.chapter-divider {
+  width: 2px;
+  height: .72em;
+  margin-top: .25em;
+  background: currentColor;
+  opacity: .48;
+}
+.chapter-heading p { margin: 8px 0 0; line-height: 1.65; }
+.cinematic-edition .app-copy .chapter-heading { margin-bottom: 18px; }
+.cinematic-edition .poster-copy h1,
+.cinematic-edition .poster-tvc h2,
+.cinematic-edition .final-cta h2 { line-height: 1.24 !important; letter-spacing: .025em !important; }
+.cinematic-edition .final-cta h2 em { font-style: normal; }
+.display-question { display: inline-block; margin-inline-start: .08em; transform: scale(1.36); transform-origin: left bottom; }
+.cinematic-edition p, .cinematic-edition nav button { overflow-wrap: break-word; }
+.cinematic-edition .modal-copy p, .cinematic-edition .store-product-desc { line-height: 1.7; }
+.cinematic-edition .final-cta p { font-family: var(--font-main); line-height: 1.65; }
+
+.modal-sheet .location-modal-card {
+  object-view-box: inset(18.45% 19.8%);
+  clip-path: inset(0 round 6% / 4.3%);
+}
+.modal-sheet .location-modal-card[alt='Thẻ địa điểm Nhà Miền'] {
+  object-view-box: inset(16.25% 19.8% 20.6%);
+}
+
+/* Match the padding built into the other card PNGs. */
+.cinematic-edition .evidence-art:has(img[alt='Trâm cài']) {
+  padding: 1.87%;
+}
+.cinematic-edition .evidence-art img[alt='Trâm cài'] {
+  aspect-ratio: 464 / 650;
+  object-fit: fill !important;
+}
+.cinematic-edition .evidence-art img[alt='Trâm cài'],
+.modal-sheet img[alt='Thẻ hung khí Trâm cài'] {
+  object-view-box: inset(18.36% 20.45%);
+  clip-path: inset(0 round 7.5% / 5.4%);
+}
+
+.poster-hero {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(590px, 79svh, 920px);
+  isolation: isolate;
+  background: var(--editorial-moss);
+  color: var(--editorial-paper);
+  border-bottom: 1px solid #c9b27d67;
+}
+.poster-art, .poster-art::after { position: absolute; inset: 0; }
+.poster-art { z-index: -1; overflow: hidden; }
+.poster-art img {
+  display: block;
+  margin-left: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.poster-art::after {
+  content: '';
+  background: linear-gradient(90deg, #132019df, #132019b8 26%, #13201938 44%, transparent 57%),
+    linear-gradient(0deg, #101b225e, transparent 27%);
+}
+.poster-copy {
+  width: min(38%, 500px);
+  margin-left: var(--editorial-gutter);
+  padding-block: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+.poster-setting { color: var(--editorial-brass); font-size: 12px; letter-spacing: .12em; margin-bottom: 24px; }
+.poster-copy h1 { font-size: clamp(68px, 9vw, 148px); line-height: .94; margin-bottom: 27px; }
+.poster-brand-mark {
+  display: block;
+  width: clamp(136px, 16vw, 222px);
+  aspect-ratio: 1108 / 1580;
+}
+.poster-brand-mark, .cinematic-edition .brand-logo, .cinematic-edition .footer-logo {
+  object-view-box: inset(17.9% 34.15% 17.9%);
+  object-fit: contain;
+  filter: none !important;
+  opacity: 1;
+}
+.tvc-trim {
+  display: grid;
+  grid-template-columns: minmax(14px, 3vw) minmax(0, 1060px) minmax(14px, 3vw);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(5px, 1.5vw, 22px);
+}
+.tvc-ornament { width: 100%; aspect-ratio: 157 / 2138; object-fit: contain; }
+.tvc-ornament-left { object-view-box: inset(3.6% 50.9% 2.4% 42.45%); }
+.tvc-ornament-right { object-view-box: inset(3.6% 38.35% 2.4% 55.05%); }
+.poster-intro { max-width: 350px; line-height: 1.75; margin-bottom: 26px; }
+.poster-tvc {
+  padding: clamp(50px, 6vw, 96px) var(--editorial-gutter);
+  background: var(--editorial-moss);
+  color: var(--editorial-paper);
+  text-align: center;
+}
+.poster-tvc h2 { font-size: clamp(40px, 5vw, 68px); margin: 0 0 22px; }
+.tvc-frame {
+  display: block;
+  object-fit: contain;
+  width: min(100%, 1060px);
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  background: #101611;
+  border: 1px solid #c9b27d67;
+}
+.tvc-player { position: relative; min-width: 0; }
+.tvc-play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: clamp(48px, 6vw, 72px);
+  aspect-ratio: 1;
+  border: 1px solid var(--editorial-brass);
+  border-radius: 50%;
+  background: #202d24e8;
+  color: var(--editorial-paper);
+  cursor: pointer;
+}
+.tvc-play:hover, .tvc-play:focus-visible { background: var(--editorial-brass); color: var(--editorial-moss); }
+.final-cta .cta-logo-mark {
+  display: block;
+  width: 44px;
+  aspect-ratio: 496 / 630;
+  filter: url(#cta-logo-transparency);
+  object-view-box: inset(17.1% 35.4%);
+  object-fit: contain;
+  margin: 0 auto 19px;
+}
+.cinematic-edition .case-section { position: relative; isolation: isolate; }
+.cinematic-edition .case-section::after {
+  display: block !important;
+  content: '' !important;
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: min(46%, 450px);
+  background: url('/assets/poster/wing.png') right center / contain no-repeat !important;
+  mix-blend-mode: multiply;
+  opacity: .15;
+  pointer-events: none;
+}
+@media (max-width: 760px) {
+  .poster-hero { min-height: 650px; align-items: end; }
+  .poster-art img { height: 82%; object-position: 79% center; }
+  .poster-art::after { background: linear-gradient(0deg, #202d24 10%, #202d24f2 25%, #202d2459 58%, transparent 79%); }
+  .poster-copy { width: auto; margin-inline: var(--editorial-gutter); padding-block: 38px; }
+  .poster-brand-mark { width: clamp(110px, 28vw, 155px); }
+  .poster-copy h1 { font-size: clamp(59px, 13vw, 92px); }
+}
+.play-step-icon { width: clamp(30px, 3.4vw, 40px); height: auto; flex-shrink: 0; color: #2c4638; }
+
+.app-flow .iphone-mock {
+  --phone-width: clamp(215px, 21vw, 275px);
+  width: var(--phone-width) !important;
+  height: auto !important;
+  aspect-ratio: 73 / 148;
+  flex: 0 0 auto;
+  border: 0 !important;
+  border-radius: 16% / 8% !important;
+  overflow: visible !important;
+  background: linear-gradient(135deg, #9d9fa2, #292b2e 28%, #16181b 66%, #787c81) !important;
+  transform: none !important;
+  box-shadow: 1px 0 #686e74, 3px 0 #2c3035, 6px 1px #555a5f,
+    8px 2px #25282b, 10px 3px #151719, 18px 25px 36px #080e0bb3 !important;
+  transition: transform .38s ease, box-shadow .38s ease;
+}
+.app-flow .iphone-mock::before, .app-flow .iphone-mock::after { content: none; }
+.app-flow .iphone-mock.is-lifted {
+  transform: translateY(-6px) scale(1.035) !important;
+  box-shadow: 1px 0 #686e74, 3px 0 #25282b, 5px 1px #151719, 12px 28px 40px #080e0bb3 !important;
+}
+.app-flow .iphone-mock .phone-screen {
+  inset: 6px !important;
+  border: 4px solid #101114;
+  border-radius: 14% / 7% !important;
+  background: #eee5d2 !important;
+}
+.app-flow .iphone-mock .phone-screen img { object-fit: contain !important; }
+.iphone-mock .phone-screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(127deg, #fff3, transparent 25%, transparent 79%, #fff1);
+}
+.iphone-island {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 14px;
+  transform: translateX(-50%);
+  width: 27%;
+  height: 3.2%;
+  border-radius: 999px;
+  background: #090a0c;
+}
+.iphone-island::after {
+  content: '';
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  right: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #536880, #151c27 54%, #090a0c 78%);
+}
+.iphone-controls, .iphone-controls::after {
+  position: absolute;
+  width: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #777c81, #292d31);
+}
+.iphone-controls { top: 23%; right: -5px; height: 9%; }
+.iphone-controls::after { content: ''; top: 153%; height: 90%; right: 0; }
+@media (max-width: 760px) {
+  .app-flow .iphone-mock { --phone-width: clamp(180px, 52vw, 225px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-flow .iphone-mock { transition: none; }
+}

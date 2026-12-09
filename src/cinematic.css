@@ -1,0 +1,95 @@
+@font-face {
+  font-family: 'An Trong Suong';
+  src: url('/assets/fonts/AnTrongSuong-VN-v5.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+.cinematic-edition {
+  --editorial-title: 'An Trong Suong', var(--font-main);
+  --font-display: var(--editorial-title);
+  --editorial-gutter: max(5vw, calc((100vw - 1380px) / 2));
+}
+
+.cinematic-edition .hero-banner {
+  height: clamp(540px, 47vw, 730px) !important;
+  border-bottom: 1px solid var(--editorial-brass);
+}
+
+.cinematic-edition .editorial-slide {
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  grid-template-areas: 'copy art';
+  gap: clamp(24px, 4vw, 68px);
+  padding: 36px var(--editorial-gutter) 74px;
+  border: 0;
+}
+
+.cinematic-edition .editorial-slide::after,
+.cinematic-edition .hero-tvc-video { display: none !important; }
+
+.cinematic-edition .editorial-slide .editorial-slide-art {
+  grid-area: art;
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.24;
+  max-height: 100%;
+  opacity: 1;
+  filter: saturate(.8) brightness(.86);
+  border: 1px solid #c9b27d75;
+  box-shadow: 0 20px 50px #10181270;
+}
+
+.cinematic-edition .editorial-slide-2 .editorial-slide-art { object-fit: contain; padding: 20px; }
+.cinematic-edition .editorial-slide-copy { grid-area: copy; margin: 0; }
+.cinematic-setting {
+  width: fit-content;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #c9b27d75;
+  color: var(--editorial-brass);
+  font-size: 12px;
+  letter-spacing: .08em;
+}
+
+.cinematic-edition .editorial-slide-copy h1 { font-size: clamp(66px, 8vw, 126px); text-wrap: balance; }
+.cinematic-edition .editorial-slide-copy h2 { font-size: clamp(48px, 6vw, 94px); }
+.cinematic-edition .editorial-slide-copy p { font-weight: 400; }
+.cinematic-edition .section-pad { padding-inline: var(--editorial-gutter) !important; }
+.cinematic-edition .section-heading h2 { font-weight: 400; font-size: clamp(39px, 5.7vw, 78px); }
+.cinematic-edition .case-layout { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+.cinematic-edition .case-archive-panel { grid-column: 1; grid-row: 1; }
+.cinematic-edition .case-copy { grid-column: 2; grid-row: 1; }
+.cinematic-edition .case-archive-panel h3 { font-family: var(--font-main) !important; }
+.cinematic-edition .suspects-section, .cinematic-edition .evidence-section { padding-block: clamp(55px, 8vw, 118px) !important; }
+.cinematic-edition .suspect-grid, .cinematic-edition .evidence-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: clamp(10px, 2vw, 32px) !important;
+}
+.cinematic-edition .store-product { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; border-radius: 0; }
+.cinematic-edition .final-cta h2 { font-weight: 400; }
+
+@media (max-width: 980px) {
+  .cinematic-edition .suspect-grid, .cinematic-edition .evidence-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+
+@media (max-width: 760px) {
+  .cinematic-edition { --editorial-gutter: max(20px, 6vw); }
+  .cinematic-edition .hero-banner { height: clamp(525px, 133vw, 700px) !important; }
+  .cinematic-edition .editorial-slide {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas: 'art' 'copy';
+    align-items: stretch;
+    gap: 18px;
+    padding-block: 18px 62px;
+  }
+  .cinematic-edition .editorial-slide .editorial-slide-art { height: 100%; min-height: 0; aspect-ratio: auto; }
+  .cinematic-setting { margin-bottom: 10px; padding-bottom: 5px; }
+  .cinematic-edition .editorial-slide-copy h1, .cinematic-edition .editorial-slide-copy h2 { font-size: clamp(40px, 11vw, 64px); }
+  .cinematic-edition .editorial-slide-controls { bottom: 8px; }
+  .cinematic-edition .case-layout, .cinematic-edition .store-product { grid-template-columns: minmax(0, 1fr); }
+  .cinematic-edition .case-copy, .cinematic-edition .case-archive-panel { grid-column: auto; grid-row: auto; }
+  .cinematic-edition .suspect-grid, .cinematic-edition .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
